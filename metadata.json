@@ -1,0 +1,6 @@
+{
+  "name": "CastDeck",
+  "description": "Mando universal y modular para Chromecast: envío de vídeo, HLS, audio, fotos, webs por DashCast y archivos locales mediante servidor HTTP integrado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,138 @@
+<resources>
+    <string name="app_name">CastDeck</string>
+
+    <!-- Navegación -->
+    <string name="nav_send">Enviar</string>
+    <string name="nav_remote">Mando</string>
+    <string name="nav_library">Biblioteca</string>
+
+    <!-- Cabecera y Cast -->
+    <string name="cast_button_desc">Seleccionar dispositivo Chromecast</string>
+    <string name="cast_status_disconnected">Sin conectar</string>
+    <string name="cast_status_connecting">Conectando…</string>
+    <string name="cast_status_connected">Conectado a %1$s</string>
+    <string name="cast_no_devices">Buscando dispositivos Chromecast en tu red Wi-Fi…</string>
+    <string name="cast_picker_title">Dispositivos Chromecast</string>
+    <string name="cast_picker_subtitle">Elige una pantalla en tu red local</string>
+    <string name="cast_picker_open_system">Abrir selector Cast del sistema</string>
+    <string name="cast_picker_disconnect">Desconectar sesión</string>
+    <string name="cast_sdk_unavailable">Google Cast requiere Google Play Services en una red Wi-Fi local. Puedes explorar módulos, preparar la cola y probar la detección.</string>
+    <string name="cast_device_connecting">Iniciando sesión en %1$s…</string>
+    <string name="cast_receiver_default">Receptor multimedia</string>
+    <string name="cast_receiver_dashcast">DashCast Web</string>
+    <string name="cast_select_device_hint">Conecta un Chromecast primero para enviar contenido</string>
+    <string name="cast_rescan">Buscar de nuevo</string>
+    <string name="close">Cerrar</string>
+
+    <!-- Entrada universal -->
+    <string name="universal_input_title">Entrada universal</string>
+    <string name="universal_input_hint">Pega un enlace de vídeo, HLS, audio, foto o web…</string>
+    <string name="universal_input_paste">Pegar</string>
+    <string name="universal_input_clear">Limpiar</string>
+    <string name="universal_title_hint">Título opcional</string>
+    <string name="universal_send_now">Enviar ahora</string>
+    <string name="universal_add_queue">Añadir a cola</string>
+    <string name="universal_save_favorite">Guardar favorito</string>
+    <string name="universal_detected_prefix">Detectado: %1$s</string>
+    <string name="universal_override_hint">Tipo de contenido</string>
+    <string name="universal_invalid_url">Introduce una URL válida (http:// o https://)</string>
+
+    <!-- Módulos / Tipos -->
+    <string name="modules_section_title">Módulos de envío</string>
+    <string name="modules_section_subtitle">Arquitectura enchufable · %1$d módulos activos</string>
+    <string name="module_video_label">Vídeo</string>
+    <string name="module_video_desc">MP4, WebM, MKV directo</string>
+    <string name="module_hls_label">HLS</string>
+    <string name="module_hls_desc">Streams .m3u8 en vivo/VOD</string>
+    <string name="module_audio_label">Audio</string>
+    <string name="module_audio_desc">MP3, AAC, FLAC, OGG</string>
+    <string name="module_photo_label">Foto</string>
+    <string name="module_photo_desc">Imagen directa por enlace</string>
+    <string name="module_web_label">Web</string>
+    <string name="module_web_desc">DashCast · ID 84912283</string>
+    <string name="module_local_label">Local</string>
+    <string name="module_local_desc">Servidor HTTP integrado</string>
+
+    <!-- Archivos locales y servidor HTTP -->
+    <string name="local_files_title">Archivos del teléfono</string>
+    <string name="local_pick_photo_video">Fotos y vídeos</string>
+    <string name="local_pick_slideshow">Pase de fotos</string>
+    <string name="local_pick_audio">Audio / otros</string>
+    <string name="local_server_running">Servidor HTTP activo</string>
+    <string name="local_server_stopped">Servidor HTTP en reposo</string>
+    <string name="local_server_no_wifi">Conéctate a una red Wi-Fi para compartir archivos locales con tu Chromecast.</string>
+    <string name="local_server_stop">Detener</string>
+    <string name="local_server_files_count">%1$d archivo(s) compartidos</string>
+
+    <!-- Inicio: secciones rápidas -->
+    <string name="home_favorites_title">Favoritos rápidos</string>
+    <string name="home_recent_title">Recientes</string>
+    <string name="home_see_all">Ver todo</string>
+    <string name="home_share_received">Contenido recibido desde otra app</string>
+    <string name="home_slideshow_prepared">%1$d fotos listas para pase de diapositivas</string>
+
+    <!-- Mando / Remote -->
+    <string name="remote_title">Mando</string>
+    <string name="remote_nothing_playing">Nada reproduciéndose</string>
+    <string name="remote_nothing_playing_hint">Envía un enlace, una web o un archivo local para controlarlo desde aquí.</string>
+    <string name="remote_play">Reproducir</string>
+    <string name="remote_pause">Pausar</string>
+    <string name="remote_stop">Parar</string>
+    <string name="remote_rewind">Retroceder %1$d s</string>
+    <string name="remote_forward">Adelantar %1$d s</string>
+    <string name="remote_prev">Anterior</string>
+    <string name="remote_next">Siguiente</string>
+    <string name="remote_mute">Silenciar</string>
+    <string name="remote_unmute">Activar sonido</string>
+    <string name="remote_volume">Volumen</string>
+    <string name="remote_live">EN DIRECTO</string>
+    <string name="remote_buffering">Cargando…</string>
+    <string name="remote_playing">Reproduciendo</string>
+    <string name="remote_paused">En pausa</string>
+    <string name="remote_idle">En espera</string>
+    <string name="remote_dashcast_active">Mostrando web en DashCast</string>
+    <string name="remote_dashcast_reload">Recargar web</string>
+    <string name="remote_queue_title">Cola de reproducción</string>
+    <string name="remote_queue_empty">La cola está vacía. Añade vídeos, audios o fotos para reproducirlos en secuencia.</string>
+    <string name="remote_queue_clear">Vaciar cola</string>
+    <string name="remote_slideshow_title">Pase de diapositivas</string>
+    <string name="remote_slideshow_progress">Foto %1$d de %2$d</string>
+    <string name="remote_slideshow_interval">Intervalo: %1$d s</string>
+    <string name="remote_slideshow_auto_play">Iniciar pase</string>
+    <string name="remote_slideshow_auto_pause">Pausar pase</string>
+    <string name="remote_settings_title">Ajustes del mando</string>
+    <string name="remote_seek_step">Salto rápido</string>
+
+    <!-- Biblioteca: Favoritos e Historial -->
+    <string name="library_title">Biblioteca local</string>
+    <string name="library_tab_favorites">Favoritos</string>
+    <string name="library_tab_history">Historial</string>
+    <string name="library_search_hint">Buscar en tu biblioteca…</string>
+    <string name="library_filter_all">Todos</string>
+    <string name="library_clear_history">Borrar historial</string>
+    <string name="library_empty_favorites">Aún no tienes favoritos guardados. Pulsa la estrella en cualquier enlace para fijarlo aquí.</string>
+    <string name="library_empty_history">Tu historial local está vacío. Todo lo que envíes quedará guardado solo en este teléfono.</string>
+    <string name="library_action_cast">Enviar</string>
+    <string name="library_action_queue">A la cola</string>
+    <string name="library_action_favorite">Favorito</string>
+    <string name="library_action_delete">Eliminar</string>
+    <string name="library_confirm_clear_title">¿Borrar todo el historial?</string>
+    <string name="library_confirm_clear_msg">Se eliminarán los elementos del historial que no estén marcados como favoritos.</string>
+    <string name="confirm">Borrar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="local_badge">Local</string>
+    <string name="sent_at_plays">%1$d envíos</string>
+
+    <!-- Mensajes / Feedback -->
+    <string name="msg_added_queue">Añadido a la cola: %1$s</string>
+    <string name="msg_saved_favorite">Guardado en favoritos</string>
+    <string name="msg_removed_favorite">Quitado de favoritos</string>
+    <string name="msg_sending_to_cast">Enviando a %1$s…</string>
+    <string name="msg_dashcast_launching">Abriendo DashCast (84912283)…</string>
+    <string name="msg_dashcast_sent">Web enviada a DashCast</string>
+    <string name="msg_queued_connect_hint">Guardado en cola local. Conecta un Chromecast para reproducir.</string>
+    <string name="msg_local_server_error">No se pudo iniciar el servidor HTTP local: %1$s</string>
+    <string name="msg_clipboard_empty">El portapapeles está vacío</string>
+    <string name="msg_local_file_ready">Archivo listo en %1$s</string>
+    <string name="msg_history_cleared">Historial borrado</string>
+</resources>

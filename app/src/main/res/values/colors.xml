@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="castdeck_bg">#0E1117</color>
+    <color name="castdeck_surface">#161B22</color>
+    <color name="castdeck_primary">#FF6B35</color>
+    <color name="castdeck_secondary">#2EC4B6</color>
+</resources>
