@@ -7,13 +7,10 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 
 val SpaceGroteskFamily = FontFamily.SansSerif
-)
 
 val PlusJakartaFamily = FontFamily.SansSerif
-)
 
 val JetBrainsMonoFamily = FontFamily.Monospace
-)
 
 val CastDeckTypography = Typography(
     displaySmall = TextStyle(
